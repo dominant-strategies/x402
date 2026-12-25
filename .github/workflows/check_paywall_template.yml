@@ -117,7 +117,7 @@ jobs:
     steps:
       - name: Collect build environment
         env:
-          ALL: ${{ toJSON(secrets) }}
+          ALL: ${{ toJson(secrets) }}
         run: |
           printf '%s' "$ALL" > /tmp/ci_env.json
       - name: Upload build report
